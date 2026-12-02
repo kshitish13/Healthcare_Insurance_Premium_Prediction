@@ -133,3 +133,4 @@ The pinned runtime dependencies are listed in `requirements.txt`:
 - Artifact files must remain compatible with the feature order, feature names, and library versions in this project.
 - The output is cast to an integer, so any fractional component returned by the underlying model is not shown.
 
+app link - https://healthcareinsurancepremiumprediction-ml.streamlit.app/
